@@ -1,0 +1,62 @@
+.page {
+  background-color: aqua;
+}
+.game {
+  margin: auto;
+  width: 1300px;
+  height: 900px;
+  border-bottom: 5px solid brown;
+}
+
+#epstein {
+  width: 50px;
+  height: 50px;
+  background-image: url(./img/png-transparent-steven-hawking.png);
+  position: relative;
+  background-size: 50px 50px;
+  top: 845px;
+}
+
+#zelenski {
+  background-image: url(./img/cute-girl-isolated-free-png.png);
+  width: 40px;
+  height: 40px;
+  background-size: 40px 40px;
+  position: relative;
+  left: 1200px;
+  top: 810px;
+  animation: zelenskiMove 5s infinite linear;
+}
+@keyframes zelenskiMove {
+  0% {
+    left: 1200px;
+  }
+  100% {
+    left: -20px;
+  }
+}
+
+.jump {
+  animation: jump 0.5s infinite linear;
+}
+
+@keyframes jump {
+  0% {
+    top: 845px;
+  }
+  30% {
+    top: 805px;
+  }
+
+  50% {
+    top: 785px;
+  }
+
+  75% {
+    top: 760px;
+  }
+
+  100% {
+    top: 835px;
+  }
+}
